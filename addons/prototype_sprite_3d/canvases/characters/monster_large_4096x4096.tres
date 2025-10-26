@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="PrototypeCanvas" load_steps=2 format=3 uid="uid://m2x3y4z5a6b7c"]
+
+[ext_resource type="Script" uid="uid://umxqm23l4nt3" path="res://addons/prototype_sprite_3d/prototype_canvas.gd" id="1_monster_large"]
+
+[resource]
+script = ExtResource("1_monster_large")
+pixel_width = 4096
+pixel_height = 4096
+dpi_value = 72
+aspect_ratio = "1:1"
+orientation = "Square"
+resolution_name = "4K Square"
+metadata/_custom_type_script = "uid://umxqm23l4nt3"

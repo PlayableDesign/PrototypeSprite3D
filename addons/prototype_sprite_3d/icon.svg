@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <!-- Top left square - Light red -->
+  <rect x="1" y="1" width="7" height="7" fill="#fca5a5"/>
+  
+  <!-- Top right square - Medium red -->
+  <rect x="8" y="1" width="7" height="7" fill="#ef4444"/>
+  
+  <!-- Bottom left square - Dark red -->
+  <rect x="1" y="8" width="7" height="7" fill="#dc2626"/>
+  
+  <!-- Bottom right square - Deep red -->
+  <rect x="8" y="8" width="7" height="7" fill="#7f1d1d"/>
+</svg>

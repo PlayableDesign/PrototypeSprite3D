@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="PrototypeCanvas" load_steps=2 format=3 uid="uid://d3o4p5q6r7s10p"]
+
+[ext_resource type="Script" uid="uid://umxqm23l4nt3" path="res://addons/prototype_sprite_3d/prototype_canvas.gd" id="1_spritesheet_16frame_large"]
+
+[resource]
+script = ExtResource("1_spritesheet_16frame_large")
+pixel_width = 4096
+pixel_height = 4096
+dpi_value = 72
+aspect_ratio = "1:1"
+description = "16-frame sprite sheet (4×4) - AAA quality animations, 1024×1024 per frame"

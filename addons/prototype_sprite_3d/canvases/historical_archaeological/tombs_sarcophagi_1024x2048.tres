@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="PrototypeCanvas" load_steps=2 format=3 uid="uid://d3o4p5q6r7s12e"]
+
+[ext_resource type="Script" uid="uid://umxqm23l4nt3" path="res://addons/prototype_sprite_3d/prototype_canvas.gd" id="1_tombs_sarcophagi"]
+
+[resource]
+script = ExtResource("1_tombs_sarcophagi")
+pixel_width = 1024
+pixel_height = 2048
+dpi_value = 72
+aspect_ratio = "1:2"
+description = "Tombs and sarcophagi - burial chambers, ancient coffins"

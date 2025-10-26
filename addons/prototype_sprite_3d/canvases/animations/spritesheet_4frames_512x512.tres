@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="PrototypeCanvas" load_steps=2 format=3 uid="uid://d3o4p5q6r7s10b"]
+
+[ext_resource type="Script" uid="uid://umxqm23l4nt3" path="res://addons/prototype_sprite_3d/prototype_canvas.gd" id="1_spritesheet_4frame_small"]
+
+[resource]
+script = ExtResource("1_spritesheet_4frame_small")
+pixel_width = 512
+pixel_height = 512
+dpi_value = 72
+aspect_ratio = "1:1"
+description = "4-frame sprite sheet (2×2) - simple idle, 128×128 per frame"

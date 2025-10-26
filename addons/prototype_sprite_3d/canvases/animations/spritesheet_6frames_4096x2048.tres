@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="PrototypeCanvas" load_steps=2 format=3 uid="uid://d3o4p5q6r7s10g"]
+
+[ext_resource type="Script" uid="uid://umxqm23l4nt3" path="res://addons/prototype_sprite_3d/prototype_canvas.gd" id="1_spritesheet_6frame_large"]
+
+[resource]
+script = ExtResource("1_spritesheet_6frame_large")
+pixel_width = 4096
+pixel_height = 2048
+dpi_value = 72
+aspect_ratio = "2:1"
+description = "6-frame sprite sheet (3×2) - detailed walk, 683×1024 per frame"

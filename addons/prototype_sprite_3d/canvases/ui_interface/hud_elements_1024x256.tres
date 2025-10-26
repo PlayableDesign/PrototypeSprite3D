@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="PrototypeCanvas" load_steps=2 format=3 uid="uid://d3o4p5q6r7s11c"]
+
+[ext_resource type="Script" uid="uid://umxqm23l4nt3" path="res://addons/prototype_sprite_3d/prototype_canvas.gd" id="1_hud_elements"]
+
+[resource]
+script = ExtResource("1_hud_elements")
+pixel_width = 1024
+pixel_height = 256
+dpi_value = 72
+aspect_ratio = "4:1"
+description = "HUD elements - health bars, progress indicators, status displays"

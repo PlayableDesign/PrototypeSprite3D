@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="PrototypeCanvas" load_steps=2 format=3 uid="uid://d3o4p5q6r7tax"]
+
+[ext_resource type="Script" uid="uid://umxqm23l4nt3" path="res://addons/prototype_sprite_3d/prototype_canvas.gd" id="1_seated_characters"]
+
+[resource]
+script = ExtResource("1_seated_characters")
+pixel_width = 1024
+pixel_height = 1024
+dpi_value = 72
+aspect_ratio = "1:1"
+description = "Seated characters - people sitting, relaxed poses"

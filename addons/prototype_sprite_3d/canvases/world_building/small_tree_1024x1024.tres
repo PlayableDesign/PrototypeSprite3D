@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="PrototypeCanvas" load_steps=2 format=3 uid="uid://c7d8e9f0g1h2i"]
+
+[ext_resource type="Script" uid="uid://umxqm23l4nt3" path="res://addons/prototype_sprite_3d/prototype_canvas.gd" id="1_small_tree"]
+
+[resource]
+script = ExtResource("1_small_tree")
+pixel_width = 1024
+pixel_height = 1024
+dpi_value = 72
+aspect_ratio = "1:1"
+orientation = "Square"
+resolution_name = "1K Square"
+metadata/_custom_type_script = "uid://umxqm23l4nt3"

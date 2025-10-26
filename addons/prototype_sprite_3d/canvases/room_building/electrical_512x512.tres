@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="PrototypeCanvas" load_steps=2 format=3 uid="uid://j4kft43lcd4t"]
+
+[ext_resource type="Script" uid="uid://umxqm23l4nt3" path="res://addons/prototype_sprite_3d/prototype_canvas.gd" id="1_electrical"]
+
+[resource]
+script = ExtResource("1_electrical")
+pixel_width = 512
+pixel_height = 512
+dpi_value = 72
+aspect_ratio = "1:1"
+orientation = "Square"
+resolution_name = "512px Square"
+metadata/_custom_type_script = "uid://umxqm23l4nt3"
